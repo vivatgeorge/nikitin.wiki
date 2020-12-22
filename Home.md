@@ -1,1 +1,1 @@
-Welcome to the nikitin wiki!
+![Студент пишет книгу](https://github.com/vivatgeorge/nikitin/blob/main/Lab1/Screenshot_1.png)
