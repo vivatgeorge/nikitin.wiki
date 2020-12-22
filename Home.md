@@ -25,3 +25,13 @@ DFD диаграмма
 Usecase диаграмма
 
 ![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/UML.png)
+
+##  Лабораторная работа 3 ## 
+
+Диаграмма последовательности
+
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb3/Screenshot_1.png)
+
+Диаграмма классов
+
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb3/Screenshot_2.png)
