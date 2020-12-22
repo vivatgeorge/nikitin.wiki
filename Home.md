@@ -30,8 +30,12 @@ Usecase диаграмма
 
 Диаграмма последовательности
 
+[Текст диаграммы](https://github.com/vivatgeorge/nikitin/blob/main/labb3/uml.txt)
+
 ![](https://github.com/vivatgeorge/nikitin/blob/main/labb3/Screenshot_1.png)
 
 Диаграмма классов
+
+[Текст диаграммы](https://github.com/vivatgeorge/nikitin/blob/main/labb3/UML2.txt)
 
 ![](https://github.com/vivatgeorge/nikitin/blob/main/labb3/Screenshot_2.png)
