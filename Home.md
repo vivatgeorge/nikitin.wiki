@@ -11,3 +11,4 @@
 
 ![](https://github.com/vivatgeorge/nikitin/blob/main/Lab1/uml1.png)
 
+##  Лабораторная работа 2 ## 
