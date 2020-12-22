@@ -12,3 +12,6 @@
 ![](https://github.com/vivatgeorge/nikitin/blob/main/Lab1/uml1.png)
 
 ##  Лабораторная работа 2 ## 
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/Screenshot_3.png)
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/Screenshot_2.png)
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/Screenshot_DFD%D0%9F%D0%95%D0%A7%D0%90%D0%A2%D0%AC.png)
