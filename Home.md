@@ -34,6 +34,8 @@ Usecase диаграмма
 
 ![](https://github.com/vivatgeorge/nikitin/blob/main/labb3/Screenshot_1.png)
 
+Студент обращается к базе данных через приложение для выбора конфигурации работы станка, приложение запрашивает данные, данные отображаются студенту через приложение
+
 Диаграмма классов
 
 [Текст диаграммы](https://github.com/vivatgeorge/nikitin/blob/main/labb3/UML2.txt)
