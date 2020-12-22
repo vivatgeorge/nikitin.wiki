@@ -21,3 +21,7 @@ IDF0 диаграмма
 DFD диаграмма
 
 ![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/Screenshot_DFD%D0%9F%D0%95%D0%A7%D0%90%D0%A2%D0%AC.png)
+
+Usecase диаграмма
+
+![](https://github.com/vivatgeorge/nikitin/blob/main/labb2/UML.png)
